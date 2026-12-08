@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp" app:cardCornerRadius="22dp"
+    app:cardBackgroundColor="#FFFFFF" app:strokeColor="#CFE0D5"
+    app:strokeWidth="1dp" app:cardElevation="6dp">
+    <LinearLayout android:orientation="horizontal" android:padding="14dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/portada" android:layout_width="96dp"
+            android:layout_height="124dp" android:scaleType="fitCenter"
+            app:shapeAppearanceOverlay="@style/EsquinasRedondas"
+            android:contentDescription="Portada de edición" />
+        <LinearLayout android:orientation="vertical"
+            android:layout_marginStart="14dp" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:layout_width="4dp" android:layout_height="18dp"
+                    android:background="@color/uteq_dorado" />
+                <TextView android:id="@+id/meta" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:ellipsize="end" android:maxLines="1"
+                    android:textColor="@color/uteq_dorado" android:textSize="12sp"
+                    android:textStyle="bold" android:letterSpacing="0.06" />
+            </LinearLayout>
+            <TextView android:id="@+id/titulo" android:layout_marginTop="7dp"
+                android:textColor="@color/uteq_verde_oscuro" android:textStyle="bold"
+                android:textSize="17sp" android:lineSpacingExtra="2dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/fecha" android:layout_marginTop="7dp"
+                android:drawableStart="@drawable/ic_event" android:drawablePadding="6dp"
+                android:textColor="@color/uteq_texto_sec" android:textSize="13sp"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/doi" android:layout_marginTop="5dp"
+                android:drawableStart="@drawable/ic_info" android:drawablePadding="6dp"
+                android:drawableTint="@color/uteq_verde"
+                android:textColor="@color/uteq_texto_ter" android:textSize="12sp"
+                android:maxLines="1" android:ellipsize="end"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal"
+                android:layout_marginTop="11dp" android:gravity="center_vertical"
+                android:background="@drawable/pila_verde"
+                android:paddingStart="14dp" android:paddingEnd="6dp"
+                android:paddingTop="6dp" android:paddingBottom="6dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Ver artículos disponibles"
+                    android:textColor="@color/uteq_verde" android:textSize="13sp"
+                    android:textStyle="bold" />
+                <ImageView
+                    android:layout_width="30dp" android:layout_height="30dp"
+                    android:background="@drawable/circulo_verde"
+                    android:padding="5dp" android:src="@drawable/ic_chevron_right"
+                    android:contentDescription="Abrir" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+

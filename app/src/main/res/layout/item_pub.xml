@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp" app:cardCornerRadius="22dp"
+    app:cardBackgroundColor="#FFFFFF" app:strokeColor="#CFE0D5"
+    app:strokeWidth="1dp" app:cardElevation="6dp">
+    <LinearLayout android:orientation="vertical" android:padding="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp"
+                android:src="@drawable/ic_article" android:contentDescription="Artículo" />
+            <TextView android:id="@+id/seccion" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:ellipsize="end" android:maxLines="1"
+                android:textColor="@color/uteq_dorado" android:textSize="12sp"
+                android:textStyle="bold" android:letterSpacing="0.08" />
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginTop="10dp" android:background="@color/uteq_borde" />
+
+        <TextView android:id="@+id/titulo" android:layout_marginTop="10dp"
+            android:textColor="@color/uteq_texto" android:textStyle="bold"
+            android:textSize="17sp" android:lineSpacingExtra="2dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView android:id="@+id/autores" android:layout_marginTop="8dp"
+            android:drawableStart="@drawable/ic_description" android:drawablePadding="6dp"
+            android:drawableTint="@color/uteq_verde"
+            android:textColor="@color/uteq_texto_sec" android:textSize="13sp"
+            android:lineSpacingExtra="2dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView android:id="@+id/fecha" android:layout_marginTop="6dp"
+            android:drawableStart="@drawable/ic_event" android:drawablePadding="6dp"
+            android:textColor="@color/uteq_texto_ter" android:textSize="12sp"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/pila_verde"
+            android:paddingStart="10dp" android:paddingEnd="6dp"
+            android:paddingTop="5dp" android:paddingBottom="5dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                android:src="@drawable/ic_info" android:contentDescription="DOI" />
+            <TextView android:id="@+id/doi" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:ellipsize="end" android:maxLines="1"
+                android:textColor="@color/uteq_verde" android:textSize="12sp" />
+            <ImageView android:layout_width="24dp" android:layout_height="24dp"
+                android:src="@drawable/ic_chevron_right"
+                android:contentDescription="Más información" />
+        </LinearLayout>
+
+        <LinearLayout android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/pdf" style="@style/BotonVerde"
+                android:text="PDF" app:icon="@drawable/ic_pdf"
+                android:layout_weight="1" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_marginEnd="5dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/html" style="@style/BotonContorno"
+                android:text="HTML" app:icon="@drawable/ic_language"
+                android:layout_weight="1" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_marginEnd="5dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/resumen" style="@style/BotonContorno"
+                android:text="Resumen" app:icon="@drawable/ic_volume_up"
+                android:layout_weight="1" android:layout_width="0dp"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+

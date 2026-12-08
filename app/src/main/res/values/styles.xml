@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RevistasUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#17623B</item>
+        <item name="colorSecondary">#C7A30A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:statusBarColor">#17623B</item>
+        <item name="android:navigationBarColor">#F3F6F4</item>
+        <item name="android:windowBackground">#F3F6F4</item>
+    </style>
+
+    <!-- Esquinas redondeadas para imágenes (portadas) -->
+    <style name="EsquinasRedondas" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <!-- Botón sólido verde (PDF) -->
+    <style name="BotonVerde" parent="Widget.Material3.Button">
+        <item name="backgroundTint">#17623B</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">12sp</item>
+        <item name="iconTint">#FFFFFF</item>
+        <item name="iconSize">16dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">44dp</item>
+    </style>
+
+    <!-- Botón delineado (HTML / Resumen) -->
+    <style name="BotonContorno" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">#17623B</item>
+        <item name="android:textColor">#17623B</item>
+        <item name="android:textSize">12sp</item>
+        <item name="iconTint">#17623B</item>
+        <item name="iconSize">16dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">44dp</item>
+    </style>
+</resources>
